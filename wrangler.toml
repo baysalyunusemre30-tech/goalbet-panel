@@ -1,0 +1,11 @@
+name = "goalbet-panel-api"
+main = "worker/index.ts"
+compatibility_date = "2026-12-29"
+workers_dev = true
+
+[vars]
+ALLOWED_ORIGINS = "https://baysalyunusemre30-tech.github.io,http://localhost:5173"
+PREDICTION_SCAN_LIMIT = "10"
+
+[observability]
+enabled = true

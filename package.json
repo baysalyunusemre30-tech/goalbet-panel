@@ -7,6 +7,8 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
+    "test": "node --experimental-strip-types --test worker/*.test.ts",
+    "typecheck:worker": "tsc --ignoreConfig --noEmit --skipLibCheck --target ES2022 --module ESNext --moduleResolution Bundler --allowImportingTsExtensions --lib ES2022,DOM worker/cloudflare.d.ts worker/index.ts worker/forecast.ts",
     "preview": "vite preview"
   },
   "dependencies": {
